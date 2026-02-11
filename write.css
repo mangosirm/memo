@@ -1,0 +1,129 @@
+body {
+    background-color: #424242;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    height: 100vh;
+}
+
+.phone-shape {
+    background-color: white;
+    width: 50vh;
+    aspect-ratio: 9 / 16;
+    border-radius: 8px;
+    overflow: hidden; 
+    /* position: relative;  */
+
+
+    display: flex;
+    flex-direction: column;
+}
+
+.쓰기상단바 {
+    
+    width: 100%;
+    height: 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    box-sizing: border-box;
+    padding: 0 15px;
+    padding-bottom: 2px;
+
+    /* border-bottom: 1px solid #3c3c3c; */
+
+
+    flex-shrink: 0;
+
+
+    box-shadow: 0px 5px 5px rgba(0,0,0,0.1);
+}
+
+.backspace, .save {
+    font-size: 15px;
+    text-decoration: none;
+    color: inherit;
+    font-weight: 400;
+}
+/* .save {
+    font-size: 15px;
+    font-weight: 400;
+} */
+
+
+.text_contents {
+    display: flex;
+    flex-direction: column;
+
+
+    flex-grow: 1;
+    /* overflow-y: auto; */
+    padding: 10px 0;
+}
+
+.title-input, .contents-input {
+    border: none;
+    outline: none;
+
+}
+
+.title-input {
+    height: 50px;
+    padding: 0 20px;
+    font-size: 20px;
+    font-weight: 500;
+
+
+    flex-shrink: 0;
+}
+
+.contents-input {
+    flex-grow: 0;
+    flex-basis: 75%;
+    flex-shrink: 0;
+    resize: none;
+    overflow-y: auto;
+
+
+
+    /* height: 100vh; */
+    padding: 0 20px;
+    padding-top: 5px;
+    font-size: 15px;
+
+
+    font-family: "NanumGothic", sans-serif;
+    font-weight: 400;
+}
+    /* box-sizing: border-box; */
+
+
+/* .hashtags-input {
+    min-height: 40px;
+    padding: 0px 20px;
+    font-size: 14px;
+    color: #aaa;
+    outline: none;
+} */
+.hashtags-input {
+    width: 100%;
+    /* min-height: 40px;
+    max-height: 50px; */
+    height: 100px;
+    padding: 10px 20px;
+    font-size: 14px;
+    color: #aaa;
+    outline: none;
+    border: none;
+    box-sizing: border-box;
+
+    font-family: "NanumGothic", sans-serif;
+    font-size: small;
+    font-weight: 400;
+
+    overflow: hidden;
+    resize: none;
+}
+

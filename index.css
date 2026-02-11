@@ -1,0 +1,229 @@
+/* === 기존 디자인 그대로 유지 === */
+body {
+    background-color: #424242;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    height: 100vh;
+}
+
+.phone-shape {
+    background-color: white;
+    width: 50vh;
+    aspect-ratio: 9 / 16;
+    border-radius: 8px;
+    overflow: hidden; /* 자식이 넘어가면 숨김 */
+    position: relative; /* 슬라이드 패널 기준 */
+}
+
+.test {
+    margin: 0;
+    width: 100%;
+    height: 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.목록 { 
+    margin-left: 1rem; 
+    cursor: pointer; 
+}
+
+.쓰기 { 
+    margin-right: 0.8rem;
+    text-decoration: none; 
+}
+
+.메모 { 
+    font-size: 0.9rem; 
+    font-weight: 500; 
+}
+
+.search-bar-form { 
+    margin: 3px 0; 
+    padding: 0.25px; 
+}
+
+.search-bar-form div { 
+    width: 100%; 
+}
+
+.memo-zone { 
+    position: relative; 
+    width: 90%; 
+    display: flex;
+    justify-content: center;
+    /* margin: 0 auto; */
+}
+
+.search-icon { 
+    position: absolute; 
+    left: 20px; 
+
+    top: 35%;
+    transform: translateY(-40%);
+    pointer-events: none;
+}
+
+/* .search-bar {
+    margin-top: 0;
+    margin-left: 15px;
+    background-color: rgb(241, 241, 241);
+    border-radius: 3px;
+    width: 80%;
+    height: 25px;
+    border: none;
+    outline: none;
+    padding-left: 30px;
+} */
+
+.search-bar {
+
+
+    background-color: rgb(241, 241, 241);
+    border-radius: 3px;
+    width: 90%;
+    height: 27px;
+    border: none;
+    outline: none;
+
+    padding-left: 30px;
+    box-sizing: border-box;
+}
+
+
+.memo-box div {
+    background-color: white;
+    margin: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 10px rgba(0,0,0,0.2);
+}
+
+.box-title {
+    /* position: absolute; */
+    margin: 0;
+    padding: 10px 15px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.box-subtitle {
+    margin: 0;
+    padding: 15px;
+    padding-top: 0px;
+    font-size: 13px;
+    color: #373737;
+}
+
+/* === 슬라이드 패널 스타일 === */
+.side-panel {
+    position: absolute;      
+    top: 0;
+    left: 0;
+    width: 65%;
+    height: 100%;
+    background-color: #ffffff;
+    padding: 30px;
+    box-shadow: none;
+    transition: left 0.3s ease;
+    z-index: 20;
+    overflow-y: auto;
+
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+}
+
+.side-panel.active {
+    transform: translateX(0);
+    box-shadow: 2px 0 5px rgba(0,0,0,0.3);
+}
+
+
+.side-panel.active {
+    left: 0;               /* 화면 안으로 스르륵 */
+}
+
+.side-panel h2 {
+    margin: 0 0 10px 0;
+    font-size: 16px;
+}
+
+.side-panel h2.with-line {
+    border-bottom: 1px solid #ccc; /* 선 스타일 */
+    padding-bottom: 20px;           /* 텍스트와 선 사이 간격 */
+    margin-bottom: 15px;            /* 아래 요소와 간격 */
+    
+    position: relative;
+}
+
+
+.side-panel ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 15px;
+}
+
+.side-panel ul li {
+    padding: 4px 0;
+    
+}
+
+/* #closePanel {
+    margin-top: 20px;
+    padding: 5px 10px;
+    cursor: pointer;
+} */
+
+#closePanel {
+    position: absolute;
+    right: 0;           /* h2 오른쪽 끝에 위치 */
+    top: 23%;
+    transform: translateY(-50%); /* 세로 중앙 맞춤 */
+    cursor: pointer;
+    font-size: 18px;
+    color: #888;        /* X 색상 */
+    user-select: none;  /* 드래그 방지 */
+}
+
+#closePanel:hover {
+    color: #f00;        /* 마우스 올리면 빨강 */
+}
+
+.side-panel p.with-line2 {
+    border-bottom: 1px solid #ccc; 
+    padding-bottom: 250px;           
+    margin-bottom: 15px;            
+    
+    position: relative;
+}
+
+
+
+/* 오버레이 전체 화면 */
+.write-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: #fff; /* 흰 화면 */
+    display: none;           /* 초기에는 숨김 */
+    z-index: 50;             /* 슬라이드 패널 위 */
+}
+
+/* 닫기 버튼 X */
+.close-overlay {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* 내부 콘텐츠 영역 */
+.write-content {
+    padding: 40px;
+}

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Home🏠</title>
+    <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+    <div class="phone-shape">
+        <div class="test">
+            <span class="목록">≣</span>
+            <span class="메모">모든 메모</span>
+            <!-- <span class="쓰기">✍️</span> -->
+
+            <a href="write.html" class="쓰기">✍️</a>
+    
+           
+
+        </div>
+
+        <!-- <div class="write-overlay" id="writeOverlay">
+            <span class="close-overlay" id="closeWrite">이전으로</span>
+            <div class="write-content">
+                <h1>새로운 작업 공간</h1>
+                <p>새로운 작업 내역 적용 가능</p>
+            </div>
+
+        </div> -->
+
+        <form class="search-bar-form">
+            <div class="memo-zone">
+                <span class="search-icon">🔎</span>
+                <input class="search-bar" placeholder="메모 검색"/>
+            </div>
+        </form>
+
+        <div class="memo-box">
+            <div>
+                <p class="box-title">제목을 입력하세요</p>
+                <p class="box-subtitle">
+                    여기에 텍스트를 입력하세용. 여기에 텍스트를 입력하세요. 
+                    여기에 텍스트를 입력하세요. 여기에 텍스트를 입력하세용.
+                </p>
+            </div>
+            <div>
+                <p class="box-title">제목을 입력하세요</p>
+                <p class="box-subtitle">
+                    여기에 텍스트를 입력하세용. 여기에 텍스트를 입력하세요. 
+                    여기에 텍스트를 입력하세요. 여기에 텍스트를 입력하세용.
+                </p>
+            </div>
+            <div>
+                <p class="box-title">제목을 입력하세요</p>
+                <p class="box-subtitle">
+                    여기에 텍스트를 입력하세용. 여기에 텍스트를 입력하세요. 
+                    여기에 텍스트를 입력하세요. 여기에 텍스트를 입력하세용.
+                </p>
+            </div>
+            <div>
+                <p class="box-title">제목을 입력하세요</p>
+                <p class="box-subtitle">
+                    여기에 텍스트를 입력하세용. 여기에 텍스트를 입력하세요. 
+                    여기에 텍스트를 입력하세요. 여기에 텍스트를 입력하세용.
+                </p>
+            </div>
+                        <div>
+                <p class="box-title">제목을 입력하세요</p>
+                <p class="box-subtitle">
+                    여기에 텍스트를 입력하세용. 여기에 텍스트를 입력하세요. 
+                    여기에 텍스트를 입력하세요. 여기에 텍스트를 입력하세용.
+                </p>
+            </div>
+        </div>
+
+        <!-- 슬라이드 패널 -->
+        <div class="side-panel" id="sidePanel">
+            <h2 class="with-line">어서오세요, OOO님.
+                <span id="closePanel">✖</span>
+            </h2>
+            <h2>목록</h2>
+            <ul>
+                <li>🖥️ 코딩</li>
+                <li>☑️ 오늘 할 일</li>
+                <li>📂 모음</li>
+            </ul>
+            <p class="with-line2"></p>
+
+            <ul>
+                <li>🗑️ 휴지통</li>
+                <li>⚙️ 설정</li>
+            </ul>
+            <!-- <button id="closePanel">닫기</button> -->
+        </div>
+
+
+
+
+    </div>
+
+
+    <script>
+        const panel = document.getElementById("sidePanel");
+        const openBtn = document.querySelector(".목록");
+        const closeBtn = document.getElementById("closePanel");
+
+        openBtn.addEventListener("click", () => {
+            panel.classList.add("active");
+        });
+
+        closeBtn.addEventListener("click", () => {
+            panel.classList.remove("active");
+        });
+    </script>
+
+
+<!-- <script>
+const writeOverlay = document.getElementById('writeOverlay');
+const openWrite = document.getElementById('openWrite');
+const closeWrite = document.getElementById('closeWrite');
+
+openWrite.addEventListener('click', () => {
+    writeOverlay.style.display = 'block';
+});
+
+closeWrite.addEventListener('click', () => {
+    writeOverlay.style.display = 'none';
+});
+</script> -->
+
+    
+</body>
+</html>
